@@ -6,3 +6,4 @@
 3) Добавил категории через OHE и обучил Ridge, дало лучший результат
 4) По бизнес метрике Ridge тоже получился лучше
 5) Сохранил Ridge-модель в pickle, сделал простой Streamlit с вводом и предсказанием
+6) Задеплоил в streamlit-community приложение. [Ссылка на задеплоенное в streamlit-community приложение](https://ml-pet-hw1-reju6rrrs83pxpiqpe5dbr.streamlit.app)
